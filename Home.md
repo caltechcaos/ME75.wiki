@@ -7,3 +7,15 @@ Welcome to the ME75 wiki!
 ## TAs
 - Malcolm Tisdale
 
+# Course Structure
+
+## Project Overview
+
+## First Term
+
+## Second Term
+
+## Third Term
+
+## Grading
+
