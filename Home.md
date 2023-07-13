@@ -4,4 +4,6 @@ Welcome to the ME75 wiki!
 ## Instructors
 - Soon-Jo Chung
 - Kalind Carpenter (JPL)
+## TAs
+- Malcolm Tisdale
 
